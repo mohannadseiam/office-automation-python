@@ -16,7 +16,7 @@ Online "merge PDF" sites are quick, but they upload your contracts, invoices and
 pip install pypdf
 ```
 
-3. Download [`pdf_merge.py`](https://github.com/REPLACE-WITH-YOUR-GITHUB-USERNAME/office-automation-python/blob/main/tools/pdf_merge.py).
+3. Download [`pdf_merge.py`](https://github.com/mohannadseiam/office-automation-python/blob/main/tools/pdf_merge.py).
 
 ## Merge a whole folder
 
