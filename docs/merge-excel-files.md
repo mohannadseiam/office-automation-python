@@ -22,7 +22,7 @@ Put all the `.xlsx`, `.xls` and `.csv` files you want to combine into one folder
 
 ## Step 2: Download the script
 
-Download [`merge_excel.py`](https://github.com/REPLACE-WITH-YOUR-GITHUB-USERNAME/office-automation-python/blob/main/tools/merge_excel.py) (free, MIT license).
+Download [`merge_excel.py`](https://github.com/mohannadseiam/office-automation-python/blob/main/tools/merge_excel.py) (free, MIT license).
 
 ## Step 3: Run it
 
