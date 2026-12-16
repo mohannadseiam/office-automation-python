@@ -1,0 +1,10 @@
+title: Office Automation with Python
+description: Free step-by-step guides and scripts to merge Excel files, merge PDFs, bulk rename files, send personalised emails, make invoices and more.
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+minima:
+  skin: classic
+header_pages:
+  - index.md
