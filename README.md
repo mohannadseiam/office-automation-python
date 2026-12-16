@@ -8,7 +8,7 @@ Three free, ready-to-run Python scripts that remove boring office chores:
 | [`pdf_merge.py`](tools/pdf_merge.py) | Joins PDFs into one file, in name order or the order you choose. Your files never leave your computer |
 | [`bulk_rename.py`](tools/bulk_rename.py) | Renames hundreds of files at once: prefix, numbering, find/replace. Preview first, undo anytime |
 
-**Step-by-step guides:** https://REPLACE-WITH-YOUR-GITHUB-USERNAME.github.io/office-automation-python/
+**Step-by-step guides:** https://mohannadseiam.github.io/office-automation-python/
 
 ## Quick start
 
