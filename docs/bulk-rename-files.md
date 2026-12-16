@@ -10,7 +10,7 @@ Renaming 400 product photos or scanned documents one by one wastes an afternoon.
 ## Install (once)
 
 1. Install Python 3.10+ from [python.org](https://www.python.org/downloads/). On Windows, tick **"Add python.exe to PATH"**.
-2. Download [`bulk_rename.py`](https://github.com/REPLACE-WITH-YOUR-GITHUB-USERNAME/office-automation-python/blob/main/tools/bulk_rename.py). It uses only Python's built-in modules, so there's nothing else to install.
+2. Download [`bulk_rename.py`](https://github.com/mohannadseiam/office-automation-python/blob/main/tools/bulk_rename.py). It uses only Python's built-in modules, so there's nothing else to install.
 
 ## Examples
 
