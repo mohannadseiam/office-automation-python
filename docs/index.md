@@ -37,4 +37,4 @@ Free, practical guides for getting rid of boring computer work. Each one solves 
 
 **[COD Profit Tracker](https://mohannad30.gumroad.com/l/cod-profit-tracker)**: an Excel tracker in Arabic and English for cash-on-delivery stores. **$5.**
 
-Free scripts: [GitHub repository](https://github.com/REPLACE-WITH-YOUR-GITHUB-USERNAME/office-automation-python)
+Free scripts: [GitHub repository](https://github.com/mohannadseiam/office-automation-python)
